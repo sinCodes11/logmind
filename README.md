@@ -18,6 +18,8 @@
 
 LLM-powered security log analyzer that combines rule-based detection (Sigma) with AI analysis to identify threats, map to MITRE ATT&CK, and generate actionable incident reports — in seconds, not hours.
 
+> **Status:** portfolio prototype. I built it to learn the stack; it has not been deployed or used in production, so no performance numbers are claimed.
+
 ## Overview
 
 LogMind ingests logs from multiple sources, applies Sigma rules and statistical anomaly detection, enriches findings with MITRE ATT&CK context, and uses Claude or OCI GenAI to produce human-readable incident summaries.
